@@ -6,13 +6,13 @@
 
 User guide
 
-Program version: 0.10.30  
+Program version: 0.19.2  
 Website: https://toolmach.click  
 Author's email: toolmachlingua@gmail.com
 
 ## Download
 
-Download the portable archive `Toolmach_0.10.30_portable.zip` from the [Releases](../../releases/latest) page.
+Download the portable archive `Toolmach_0.19.2_portable.zip` from the [Releases](../../releases/latest) page.
 
 ## Contents
 
@@ -34,7 +34,8 @@ Download the portable archive `Toolmach_0.10.30_portable.zip` from the [Releases
 16. [Moving to another computer or a USB drive](#16-moving-to-another-computer-or-a-usb-drive)
 17. [How to remove the program](#17-how-to-remove-the-program)
 18. [If something does not work](#18-if-something-does-not-work)
-19. [Author and license](#19-author-and-license)
+19. [Additional features](#19-additional-features)
+20. [Author and license](#20-author-and-license)
 
 ## 1. What the program does
 
@@ -48,16 +49,16 @@ How it works:
 3) a window with the translation appears next to it.
 
 Key points:
-- 15 languages, from any language to any other.
+- 17 languages, from any language to any other.
 - Once the languages are downloaded, translation works offline.
 - The program is portable: no installation and no administrator
    rights are needed.
 - No telemetry: the program sends nothing about you.
 - All files and settings stay in the program folder only.
 
-Languages: English, Русский, Українська, Español, Čeština, Polski,
-Deutsch, Français, Italiano, 日本語, Português, Türkçe, 中文, 한국어,
-العربية.
+Languages: English, Русский, Українська, Deutsch, Français, Español, Italiano,
+Português, Polski, Čeština, Türkçe, Bahasa Indonesia, Tiếng Việt,
+中文 (简体), 日本語, 한국어, العربية.
 
 ## 2. System requirements
 
@@ -67,6 +68,8 @@ Deutsch, Français, Italiano, 日本語, Português, Türkçe, 中文, 한국어
    language (translation in both directions).
 - Internet is needed only to download languages and updates and to
    check files. Translation itself works offline.
+- Online translation via DeepL or Google needs
+   the internet (see section 19.4).
 
 ## 3. How to start the program
 
@@ -201,7 +204,7 @@ Selected items are marked with a check mark. The menu closes when you
 click outside it or press Esc. Settings are saved automatically.
 
 - "Interface language" — the language of the program menu and
-   windows (15 languages). Changes immediately.
+   windows (17 languages). Changes immediately.
 
 - "Translation language" — "From language", "To language", "Detect text language",
    "Remove language" (see section 5).
@@ -235,7 +238,7 @@ click outside it or press Esc. Settings are saved automatically.
 - "Check files (internet required)" — checks the program files (see section 13).
 
 - "About Toolmach Lingua" — version, author, license, components used and
-   "Help" (a short version of this guide).
+   "User guide" (this guide).
 
 - "Donate" — the page for supporting the author.
 
@@ -335,6 +338,8 @@ folder. The only exception is the startup entry, if you turned on
 "Start with Windows" yourself.
 The texts you translate are not sent anywhere: recognition and
 translation run on your computer.
+The exception is online translation (see section
+19.4): with it, the recognized text is sent to DeepL or Google.
 
 ## 15. Resetting the settings
 
@@ -405,23 +410,153 @@ folder (see section 3).
 Error details are written to the toolmach.log file next to the
 program.
 
-## 19. Author and license
+## 19. Additional features
 
-Author: Wizardsl\
-Email: toolmachlingua@gmail.com\
-Website: https://toolmach.click
+19.1. Screenshot
+----------------
+
+Menu → "Screenshot" → "Take screenshot", or the PrtScr key
+(you can choose another one in "Screenshot hotkey").
+
+1) The screen freezes. Draw an area with the left mouse button;\
+   its size is shown in the corner of the frame.
+2) The frame can be moved and resized by the handles on its edges
+   and corners.
+3) To the right of the frame are the tools: pencil, line, arrow,
+   rectangle, marker (each with its own color), text, bubble,
+   "Translate area", filled rectangle and oval, blur and pixelate
+   (to hide data on the screenshot).
+4) Below the frame: "Close" (Esc), "Print" (Ctrl+P),
+   "Copy" (Ctrl+C), "Save" as PNG, JPEG or BMP (Ctrl+S)
+   and "Undo" (Ctrl+Z).
+Ctrl+A selects the whole screen.
+
+What you have drawn can be edited: click an object with no tool
+selected to move it, resize it or change its color. Double-click
+a text or a bubble to edit its text. Delete removes the object.
+With Shift, a line or an arrow snaps to 45°, and filled shapes
+become a square or a circle.
+
+Speech bubbles: six shapes — speech, caption, thought, thought oval,
+shout, whisper. Drag the yellow handle to move the tail; drag the
+blue circle to move the text inside the bubble. Shape, fill, border,
+font and text color are set in the "Bubble" panel. Until you
+choose a text color, the text is black or white, whichever is easier
+to read on the fill.
+
+Translation on a screenshot: while a screenshot is open, the
+translation key \~ turns on "Translate area". Draw around the
+text on the screenshot and a translation window appears. The
+"Paste onto screenshot" button in its title bar covers the area with
+a patch showing the translation. The patch is edited like a bubble.
+
+19.2. Live translation
+----------------------
+
+Translates an area where the text keeps changing: subtitles, game
+dialogue, chat messages. You do not need to press the translation
+key for every phrase.
+
+1) Press F9 or Menu → "Live translation" → "Start live translation".
+2) Draw around the area with text. A green frame stays around it.
+3) When the text in the area changes, the translation window
+   updates by itself.
+
+Above the frame there is a tab with the "Pause" and
+"Stop live translation" buttons. You can also stop by pressing the live
+translation key again or by closing the translation window. The
+translation window can be dragged to any convenient place.
+If the window with the text gets covered by another window or
+minimized, live translation pauses by itself and resumes when the
+window is visible again.
+
+"Check frequency": "Twice a second", "Once a second" (default)
+or "Every 2 seconds". The more often, the faster the translation,
+but the higher the load on the computer. The dot on the tab blinks
+at every check.
+Normal translation and screenshots work as usual during live
+translation.
+
+19.3. Text recognition: Windows OCR
+-----------------------------------
+
+Menu → "Text recognition": "Tesseract (built-in)" (default) or "Windows OCR".
+Windows OCR is built into Windows 10 and 11 and reads Chinese,
+Japanese and Korean better, as well as small and colored text in
+games. The choice applies to normal translation, live translation and
+translation on a screenshot.
+
+Windows OCR needs the text recognition package for the language you
+translate from: Windows Settings → Time & language → Language →
+"Add a language" → choose the language → "Install". The "Optical
+character recognition" option must be turned on.
+If the package is missing, Tesseract recognizes the text and the
+program shows a hint with the "Open language settings" button.
+
+An icon in the title bar of the translation window shows how the text
+was recognized (hover the mouse over it to see a hint).
+
+19.4. Online translation: DeepL and Google
+------------------------------------------
+
+Translation via DeepL or Google with your own API key. It is usually
+more accurate than offline translation, especially for long phrases.
+It is off by default.
+
+Important: with online translation, the recognized text is sent to
+DeepL or Google over the internet. The key owner — you — pays for
+the translation. The program warns you about this the first time
+you turn it on.
+
+How to turn it on:
+1) Menu → "Online translation" → "Keys…".
+2) Paste a DeepL or Google key, press "Check", then
+   "Save". The same window says where to get a key.
+3) Menu → "Online translation" → "DeepL" or "Google".
+
+Terms as of 15.12.2026 (may change):
+- Google — 500,000 characters a month free, then $20 per 1 million.
+   A Google Cloud account with billing details is required.
+- DeepL — a new key: 1,000,000 characters free once, then paid.
+   An old API Free key (ending in ":fx") — 500,000 characters
+   a month.
+One line of game dialogue is 50–150 characters. The same text is not
+sent twice.
+
+Keys are stored encrypted in settings.json and work only on this
+computer and in this Windows user account. After moving the folder,
+the keys must be entered again.
+
+If something goes wrong, the program translates offline as usual:
+- the letter "D" or "G" in the title bar of the translation window
+   means the service translated the text;
+- a crossed-out letter — the key was not accepted or the character
+   limit ran out; a hint appears with the "Switch to offline"
+   and "Keys…" buttons, and the menu shows a red
+   "key not accepted" mark next to the service;
+- a crossed-out cloud — no internet or a service error.
+To go back to offline translation: Menu → "Online translation" →
+"Offline (built-in)".
+
+## 20. Author and license
+
+- Author: Wizardsl
+- Email: toolmachlingua@gmail.com
+- Website: https://toolmach.click
 
 Found a bug or have an idea? Write an email and, if possible, attach
 the toolmach.log file and a screenshot.
 
-The program is free for non-commercial use
-(PolyForm Noncommercial License 1.0.0).
+The program is free, including for work and commercial use.
+You may share the unmodified archive free of charge; selling or
+modifying the program is not allowed.
 The full license text is in the LICENSE.txt file in the program
 folder. Authorship and licenses of third-party components are in the
 THIRD-PARTY-NOTICES.txt file. You can read the same in the
 "About Toolmach Lingua" menu, tabs "License" and "Software used".
 
-Copyright © 2026–2027 Wizardsl\
+Copyright © 2026–2027 Wizardsl
+
 Project Toolmach Lingua
 
 ## Support the project
@@ -446,13 +581,13 @@ Toolmach Lingua is free. If it is useful to you, you can support the author:
 
 VirusTotal report for the archive:
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/2cbd50145707ed381708ca7d1a3e826728f65fa3ceac917708a1e17a580c7abf)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/e21acfc3381115828cf138800ae17b846c24c4329bbc0ddb1060583462bde82f)
 
-File: `Toolmach_0.10.30_portable.zip`  
-SHA-256: `2cbd50145707ed381708ca7d1a3e826728f65fa3ceac917708a1e17a580c7abf`
+File: `Toolmach_0.19.2_portable.zip`  
+SHA-256: `e21acfc3381115828cf138800ae17b846c24c4329bbc0ddb1060583462bde82f`
 
 Check the hash in PowerShell:
 
 ```powershell
-Get-FileHash .\Toolmach_0.10.30_portable.zip -Algorithm SHA256
+Get-FileHash .\Toolmach_0.19.2_portable.zip -Algorithm SHA256
 ```
