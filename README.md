@@ -6,13 +6,13 @@
 
 User guide
 
-Program version: 0.19.2  
+Program version: 0.19.3  
 Website: https://toolmach.click  
 Author's email: toolmachlingua@gmail.com
 
 ## Download
 
-Download the portable archive `Toolmach_0.19.2_portable.zip` from the [Releases](../../releases/latest) page.
+Download the portable archive `Toolmach_0.19.3_portable.zip` from the [Releases](../../releases/latest) page.
 
 ## Contents
 
@@ -581,13 +581,13 @@ Toolmach Lingua is free. If it is useful to you, you can support the author:
 
 VirusTotal report for the archive:
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/e21acfc3381115828cf138800ae17b846c24c4329bbc0ddb1060583462bde82f)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/46dfa12f8ed899b93662d55bf33655d3a3e8d4960250983029577cf168d192f2)
 
-File: `Toolmach_0.19.2_portable.zip`  
-SHA-256: `e21acfc3381115828cf138800ae17b846c24c4329bbc0ddb1060583462bde82f`
+File: `Toolmach_0.19.3_portable.zip`  
+SHA-256: `46dfa12f8ed899b93662d55bf33655d3a3e8d4960250983029577cf168d192f2`
 
 Check the hash in PowerShell:
 
 ```powershell
-Get-FileHash .\Toolmach_0.19.2_portable.zip -Algorithm SHA256
+Get-FileHash .\Toolmach_0.19.3_portable.zip -Algorithm SHA256
 ```
