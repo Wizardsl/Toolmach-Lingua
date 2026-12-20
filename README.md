@@ -6,13 +6,13 @@
 
 User guide
 
-Program version: 0.19.3  
+Program version: 0.19.5  
 Website: https://toolmach.click  
 Author's email: toolmachlingua@gmail.com
 
 ## Download
 
-Download the portable archive `Toolmach_0.19.3_portable.zip` from the [Releases](../../releases/latest) page.
+Download the portable archive `Toolmach_0.19.5_portable.zip` from the [Releases](../../releases/latest) page.
 
 ## Contents
 
@@ -21,21 +21,24 @@ Download the portable archive `Toolmach_0.19.3_portable.zip` from the [Releases]
 3. [How to start the program](#3-how-to-start-the-program)
 4. [First start](#4-first-start)
 5. [Choosing languages](#5-choosing-languages)
-6. [How to translate text: step by step](#6-how-to-translate-text-step-by-step)
+6. [Translating a screen area: step by step](#6-translating-a-screen-area-step-by-step)
 7. [Ways to select text](#7-ways-to-select-text)
 8. [Translation window](#8-translation-window)
-9. [Program menu](#9-program-menu)
-10. [Colors and your own color schemes](#10-colors-and-your-own-color-schemes)
-11. [Pause](#11-pause)
-12. [Program updates](#12-program-updates)
-13. [File check](#13-file-check)
-14. [Where data is stored](#14-where-data-is-stored)
-15. [Resetting the settings](#15-resetting-the-settings)
-16. [Moving to another computer or a USB drive](#16-moving-to-another-computer-or-a-usb-drive)
-17. [How to remove the program](#17-how-to-remove-the-program)
-18. [If something does not work](#18-if-something-does-not-work)
-19. [Additional features](#19-additional-features)
-20. [Author and license](#20-author-and-license)
+9. [Screenshot](#9-screenshot)
+10. [Live translation](#10-live-translation)
+11. [Text recognition: Tesseract and Windows OCR](#11-text-recognition-tesseract-and-windows-ocr)
+12. [Online translation: DeepL and Google](#12-online-translation-deepl-and-google)
+13. [Program menu](#13-program-menu)
+14. [Colors and your own color schemes](#14-colors-and-your-own-color-schemes)
+15. [Pause](#15-pause)
+16. [Program updates](#16-program-updates)
+17. [File check](#17-file-check)
+18. [Where data is stored](#18-where-data-is-stored)
+19. [Resetting the settings](#19-resetting-the-settings)
+20. [Moving to another computer or a USB drive](#20-moving-to-another-computer-or-a-usb-drive)
+21. [How to remove the program](#21-how-to-remove-the-program)
+22. [If something does not work](#22-if-something-does-not-work)
+23. [Author and license](#23-author-and-license)
 
 ## 1. What the program does
 
@@ -43,18 +46,42 @@ Toolmach Lingua translates text right from your screen. It does not matter
 where the text is: in a game, a browser, a PDF, a picture or the window
 of any program. It can even be text that cannot be selected and copied.
 
-How it works:
-1) you press the translation key (\~ by default);
-2) you draw a frame around a piece of the screen with text;
-3) a window with the translation appears next to it.
+Main features:
 
-Key points:
+- Translating a screen area — press the translation key, draw around
+   the text with the mouse, and a window with the translation appears
+   next to it (sections 6–8).
+
+- Screenshot — a screenshot of an area with drawing, arrows, speech
+   bubbles, blur and translation right on the screenshot; copy, print
+   and save to a file (section 9).
+
+- Live translation — the program watches an area by itself and
+   translates the text as soon as it changes: subtitles, game
+   dialogue, chat (section 10).
+
+- Two ways to recognize text — the built-in Tesseract and Windows
+   OCR, which reads Chinese, Japanese, Korean and small text better
+   (section 11).
+
+- Online translation via DeepL or Google with your own key —
+   optional, usually more accurate for long phrases (section 12).
+
+Default keys (any of them can be changed in the menu):
+- \~ — translate an area;
+- PrtScr — screenshot;
+- F9 — live translation (on and off).
+The same combination cannot be assigned to two features.
+
+Also:
 - 17 languages, from any language to any other.
 - Once the languages are downloaded, translation works offline.
+- The program is free, including for work.
 - The program is portable: no installation and no administrator
    rights are needed.
 - No telemetry: the program sends nothing about you.
 - All files and settings stay in the program folder only.
+- No sign-up, no account.
 
 Languages: English, Русский, Українська, Deutsch, Français, Español, Italiano,
 Português, Polski, Čeština, Türkçe, Bahasa Indonesia, Tiếng Việt,
@@ -63,13 +90,13 @@ Português, Polski, Čeština, Türkçe, Bahasa Indonesia, Tiếng Việt,
 ## 2. System requirements
 
 - Windows 10 or Windows 11, 64-bit (x64).
-- About 300 MB of disk space for the program itself (including the
-   built-in Python helper) and about 400 MB for each downloaded
+- About 330 MB of disk space for the program itself (including the
+   built-in Python helper) and 150 to 500 MB for each downloaded
    language (translation in both directions).
 - Internet is needed only to download languages and updates and to
    check files. Translation itself works offline.
 - Online translation via DeepL or Google needs
-   the internet (see section 19.4).
+   the internet (see section 12).
 
 ## 3. How to start the program
 
@@ -79,9 +106,9 @@ Step 1. Extract the archive.
    Do not run the program straight from the archive: it will not be
    able to save settings or download languages.
 
-Tip: extract it to a convenient folder, for example
-   C:\Programs\Toolmach, or to a USB drive. You can move the whole
-   folder later.
+Tip: extract the archive to any convenient folder on any drive,
+   for example C:\Programs\Toolmach, or to a USB drive. You can move
+   the whole folder later.
 
 Step 2. Open the Toolmach folder and run Toolmach.exe
    (icon: a green circle with a white letter "T").
@@ -89,18 +116,20 @@ Step 2. Open the Toolmach folder and run Toolmach.exe
    needs them.
 
 Step 3. If Windows shows a blue window "Windows protected your PC":\
-   the program has no paid digital signature, so Windows does not
-   know it yet. Click "More info" → "Run anyway". This window appears
-   only on the first start.
-   The antivirus scan report for the program is available on
-   https://toolmach.click.
+   the program has no digital signature (a signature costs quite
+   a lot of money), so Windows does not know it. Click "More info" →
+   "Run anyway". This window appears only on the first start.
+   The antivirus scan report (VirusTotal) is on the main page of the
+   website, in the download block:\
+   https://toolmach.click/en/#download
 
 ## 4. First start
 
 1) The program shows a hint: "To translate text, press \~, then outline the area with the left mouse button."
    and asks: "Create a desktop shortcut?"\
    "Yes" — a shortcut appears on the desktop.\
-   "No" — you will start the program from its folder.
+   "No" — you will start the program from its folder: the
+   Toolmach.exe file (a green circle with a white letter "T").
 
 2) The program has no main window: it lives in the system tray.
    The tray is the area with small icons in the bottom right corner
@@ -110,8 +139,8 @@ Step 3. If Windows shows a blue window "Windows protected your PC":\
    it may be hidden there. To keep the icon always visible, drag it
    with the mouse from that pop-up onto the taskbar.
 
-3) All settings are in the program menu: RIGHT-click the "T" icon
-   in the tray.
+3) All features and settings are in the program menu: RIGHT-click
+   the "T" icon in the tray (see section 13).
 
 ## 5. Choosing languages
 
@@ -124,10 +153,11 @@ and into which language.
 
 Languages that are not downloaded yet are marked "download".
 When you choose such a language, the program downloads everything
-it needs: text recognition and translation models (about 200 MB per
-language). This requires internet. A window with percentages shows
-the progress. On the very first download the program also downloads
-its built-in translation helper (Python); this happens only once.
+it needs: text recognition and translation models (150 to 500 MB
+of disk space per language, depending on the language).
+This requires internet. A window with percentages shows the progress.
+On the very first download the program also downloads its built-in
+translation helper (Python); this happens only once.
 
 Good to know:
 - If you choose a language that is already set in the other half
@@ -141,11 +171,15 @@ Good to know:
    language you do not need and frees disk space. English cannot be
    removed.
 
-## 6. How to translate text: step by step
+The chosen languages apply to all features: translating an area,
+translation on a screenshot and live translation.
+
+## 6. Translating a screen area: step by step
 
 1) Press and release the translation key \~. It is the key to
    the left of digit 1, below Esc. The mouse cursor turns into
    a pencil.
+   You can choose another key in the menu → "Translation hotkey".
 2) Move the pencil to the beginning of the text.
 3) Hold down the left mouse button and drag a frame so that the text
    is inside.
@@ -183,6 +217,9 @@ After pressing the translation key you can select in different ways:
 
 - Esc: cancels the selection.
 
+If the text in one place changes by itself (subtitles, chat), live
+translation is more convenient (section 10).
+
 ## 8. Translation window
 
 - Select part of the translation with the left mouse button, as in
@@ -197,7 +234,143 @@ After pressing the translation key you can select in different ways:
 - Close: click outside the window, press Esc or click the cross
    in the title bar.
 
-## 9. Program menu
+Icons in the title bar show how the text was recognized (section 11)
+and who translated it — the offline model, DeepL or Google
+(section 12). Hover the mouse over an icon to see a hint.
+
+## 9. Screenshot
+
+How to take a screenshot: the PrtScr key or Menu → "Screenshot" →
+"Take screenshot". You can choose another key in the menu →
+"Screenshot" → "Screenshot hotkey".
+
+1) The screen freezes. Draw an area with the left mouse button;\
+   its size is shown in the corner of the frame.
+2) The frame can be moved and resized by the handles on its edges
+   and corners.
+3) To the right of the frame are the tools: pencil, line, arrow,
+   rectangle, marker (each with its own color), text, bubble,
+   "Translate area", filled rectangle and oval, blur and pixelate
+   (to hide data on the screenshot).
+4) Below the frame: "Close" (Esc), "Print" (Ctrl+P),
+   "Copy" (Ctrl+C), "Save" as PNG, JPEG or BMP (Ctrl+S)
+   and "Undo" (Ctrl+Z).
+Ctrl+A selects the whole screen.
+Arrow keys move the frame by 1 pixel, Shift + arrow resizes it.
+If a drawn object is selected, the arrows move that object.
+
+Editing what you have drawn: click an object with no tool selected
+to move it, resize it or change its color. Double-click a text or
+a bubble to edit its text. Delete removes the object. With Shift,
+a line or an arrow snaps to 45°, and filled shapes become a square
+or a circle.
+
+Speech bubbles: six shapes — speech, caption, thought, thought oval,
+shout, whisper. Drag the yellow handle to move the tail; drag the
+blue circle to move the text inside the bubble. Shape, fill, border,
+font and text color are set in the "Bubble" panel. Until you
+choose a text color, the text is black or white, whichever is easier
+to read on the fill.
+
+Translation on a screenshot: while a screenshot is open, the
+translation key \~ turns on "Translate area". Draw around the
+text on the screenshot and a translation window appears. The
+"Paste onto screenshot" button in its title bar covers the area with
+a patch showing the translation. The patch is edited like a bubble.
+
+## 10. Live translation
+
+Translates an area where the text keeps changing: subtitles, game
+dialogue, chat messages. You do not need to press the translation
+key for every phrase.
+
+1) Press F9 or Menu → "Live translation" → "Start live translation".
+2) Draw around the area with text. A green frame stays around it.
+3) When the text in the area changes, the translation window
+   updates by itself.
+
+Above the frame there is a tab with the "Pause" and
+"Stop live translation" buttons. To stop, press the live translation key
+again or close the translation window. The translation window can be
+dragged to any convenient place.
+If the window with the text gets covered by another window or
+minimized, live translation pauses by itself and resumes when the
+window is visible again.
+
+"Check frequency": "Twice a second", "Once a second" (default)
+or "Every 2 seconds". The more often, the faster the translation,
+but the higher the load on the computer. The dot on the tab blinks
+at every check.
+You can choose another key in the menu → "Live translation" →
+"Live translation hotkey".
+Normal translation and screenshots work as usual during live
+translation.
+
+## 11. Text recognition: Tesseract and Windows OCR
+
+Before translating, the program recognizes the text in the picture.
+The method is chosen in the menu → "Text recognition":
+- "Tesseract (built-in)" (default) — built-in recognition, downloaded
+   together with the language, nothing to set up;
+- "Windows OCR" — built into Windows 10 and 11, reads Chinese,
+   Japanese and Korean better, as well as small and colored text
+   in games.
+The choice applies to translating an area, live translation and
+translation on a screenshot.
+
+Windows OCR needs the text recognition package for the language you
+translate from: Windows Settings → Time & language → Language →
+"Add a language" → choose the language → "Install". The "Optical
+character recognition" option must be turned on.
+If the package is missing, Tesseract recognizes the text and the
+program shows a hint with the "Open language settings" button.
+
+An icon in the title bar of the translation window shows how the text
+was recognized (hover the mouse over it to see a hint).
+
+## 12. Online translation: DeepL and Google
+
+Translation via DeepL or Google with your own API key. It is usually
+more accurate than offline translation, especially for long phrases.
+It is off by default: the program translates offline.
+
+Important: with online translation, the recognized text is sent to
+DeepL or Google over the internet. The key owner — you — pays for
+the translation. The program warns you about this the first time
+you turn it on.
+
+How to turn it on:
+1) Menu → "Online translation" → "Keys…".
+2) Paste a DeepL or Google key, press "Check", then
+   "Save". The same window says where to get a key.
+3) Menu → "Online translation" → "DeepL" or "Google".
+
+Terms as of 15.12.2026 (may change):
+- Google — 500,000 characters a month free, then $20 per 1 million.
+   A Google Cloud account with billing details is required.
+- DeepL — a new key: 1,000,000 characters free once, then paid.
+   An old API Free key (ending in ":fx") — 500,000 characters
+   a month.
+One line of game dialogue is 50–150 characters. The same text is not
+sent twice.
+
+Keys are stored encrypted in settings.json and work only on this
+computer and in this Windows user account. After moving the folder,
+the keys must be entered again.
+
+If something goes wrong, the program translates offline as usual.
+Icons in the title bar:
+- the letter "D" or "G" in the title bar of the translation window
+   means the service translated the text;
+- a crossed-out letter — the key was not accepted or the character
+   limit ran out; a hint appears with the "Switch to offline"
+   and "Keys…" buttons, and the menu shows a red
+   "key not accepted" mark next to the service;
+- a crossed-out cloud — no internet or a service error.
+To go back to offline translation: Menu → "Online translation" →
+"Offline (built-in)".
+
+## 13. Program menu
 
 The menu opens when you right-click the "T" icon in the tray.
 Selected items are marked with a check mark. The menu closes when you
@@ -209,42 +382,59 @@ click outside it or press Esc. Settings are saved automatically.
 - "Translation language" — "From language", "To language", "Detect text language",
    "Remove language" (see section 5).
 
-- "Translation hotkey" — which key calls the translation:\
+- "Translation hotkey" — which key calls area translation:\
    Tilde key \~, Alt + \~, Ctrl + \~ or "Custom key…".
-   In the "Custom key" window simply press the key or combination
-   you want: up to two modifier keys (Ctrl, Alt, Shift, Win) and one
-   main key or mouse button (middle, side buttons).
-   The program tells you right away whether the combination fits.
-   System combinations (Ctrl+C, Alt+Tab and similar), the left and
-   right mouse buttons and Esc cannot be assigned. Letters, digits and
-   Space need Ctrl, Alt or Win.\
-   "Assign" — save, "Reset to \~" — return the default
-   key, "Cancel" — keep the old one.
-   A combination already taken by another program cannot be assigned.
 
 - "Translation font size" — the text size in the translation window (8 to 24).
 
 - "Color" — ready-made color schemes for the translation window
    and the selection frame, your own schemes and "Customize colors…"
+   (see section 14).
+
+- "Screenshot" — "Take screenshot" and "Screenshot hotkey": PrtScr or
+   a custom key (see section 9).
+
+- "Live translation" — turn live translation on and off, its key
+   (F9 or a custom one), check frequency and description
    (see section 10).
+
+- "Text recognition" — Tesseract or Windows OCR (see section 11).
+
+- "Online translation" — offline, DeepL or Google, keys
+   (see section 12).
 
 - "Start with Windows" — the program starts by itself when you sign in
    to Windows. If you move the program folder, the path is updated on
    the next start.
 
-- "Toolmach Lingua update" — automatic update checks (once a week or once
-   a month) and a manual check (see section 12).
+- "Toolmach Lingua update" — automatic update checks ("Once an hour",
+   "Once a day", "Once a week" or "Once a month")
+   and a manual check (see section 16).
 
-- "Check files (internet required)" — checks the program files (see section 13).
+- "Check files (internet required)" — checks the program files (see section 17).
 
-- "About Toolmach Lingua" — version, author, license, components used and
-   "User guide" (this guide).
+- "About Toolmach Lingua" — version, author, license, components used,
+   "User guide" (this guide) and the "Version history" link.
 
-- "Donate" — the page for supporting the author.
+- "Support the project" — the page for supporting the author.
 
 - "Exit" — close the program.
 
-## 10. Colors and your own color schemes
+Custom key (for translation, screenshot and live translation).
+In the "Custom key" window simply press the key or combination
+you want: up to two modifier keys (Ctrl, Alt, Shift, Win) and one
+main key or mouse button (middle, side buttons).
+The program tells you right away whether the combination fits.
+These cannot be assigned:
+- system combinations (Ctrl+C, Alt+Tab and similar), the left and
+   right mouse buttons and Esc; letters, digits and Space need Ctrl,
+   Alt or Win;
+- a combination taken by another program;
+- a combination already assigned to another Toolmach Lingua feature.\
+"Assign" — save, "Reset to \~" — return the default
+key, "Cancel" — keep the old one.
+
+## 14. Colors and your own color schemes
 
 Ready-made schemes: menu → "Color" → choose a scheme
 (for example, "White background, black text").
@@ -289,19 +479,21 @@ Other buttons:
 You can have up to three own schemes. When you try to save a fourth
 one, the program offers to replace one of the existing ones.
 
-## 11. Pause
+## 15. Pause
 
 A double click with the left button on the tray icon pauses the
-program: the translation key does nothing (handy if a game needs this
-key). Another double click turns the program back on.
+program: the translation, screenshot and live translation keys do
+nothing (handy if a game needs these keys). Another double click
+turns the program back on.
 When you hover the mouse over the icon, the tooltip shows that the
 program is paused.
 
-## 12. Program updates
+## 16. Program updates
 
 Menu → "Toolmach Lingua update":
 - "Automatic update check (internet required)" — the program checks for a new version by
-   itself "Once a week" or "Once a month" (your choice).
+   itself "Once an hour", "Once a day",
+   "Once a week" or "Once a month" (your choice).
    Off by default.
 - "Check for updates (internet required)" — check right now.
 
@@ -311,7 +503,11 @@ Downloaded languages and your settings are kept.
 If something goes wrong, the previous version is restored.
 Checking and downloading need internet. Nothing about you is sent.
 
-## 13. File check
+What changed in the new version: the "What's new in this version?" link in the
+window after the update, or "Version history" in the "About Toolmach Lingua"
+window.
+
+## 17. File check
 
 Menu → "Check files (internet required)".
 The program checks its files, translation models and language files
@@ -320,13 +516,15 @@ suddenly stopped working or works with errors.
 On every start the program also does a quick offline check and tells
 you if something is wrong.
 
-## 14. Where data is stored
+## 18. Where data is stored
 
 Everything is in the program folder, next to Toolmach.exe:
 - settings.json — your settings;
 - toolmach.log — the work log (useful when reporting a bug);
 - python, models, tessdata — the translation helper, translation
-   models and text recognition files (downloaded automatically);
+   models and text recognition files (downloaded automatically).
+   The program has its own Python in its folder: it does not use or
+   change the Python installed on your system;
 - LICENSE.txt — the program license;
 - THIRD-PARTY-NOTICES.txt — authorship and licenses of third-party
    components (text recognition, translation models and others);
@@ -338,26 +536,27 @@ folder. The only exception is the startup entry, if you turned on
 "Start with Windows" yourself.
 The texts you translate are not sent anywhere: recognition and
 translation run on your computer.
-The exception is online translation (see section
-19.4): with it, the recognized text is sent to DeepL or Google.
+The exception is online translation (see section 12):\
+with it, the recognized text is sent to DeepL or Google.
 
-## 15. Resetting the settings
+## 19. Resetting the settings
 
 1) Close the program: right-click the icon → "Exit".
 2) Delete the settings.json file in the program folder.
 3) Start the program again.
 
-All settings return to their defaults, your own color schemes are
-deleted. Downloaded languages stay.
+All settings return to their defaults; your own color schemes and
+online translation keys are deleted. Downloaded languages stay.
 
-## 16. Moving to another computer or a USB drive
+## 20. Moving to another computer or a USB drive
 
 Close the program and copy the whole Toolmach folder.
 Settings and downloaded languages move with it, nothing has to be
-downloaded again. If "Start with Windows" was on, the path is updated on
-the first start in the new place.
+downloaded again. Online translation keys must be entered again on
+the new computer (see section 12). If "Start with Windows" was on, the
+path is updated on the first start in the new place.
 
-## 17. How to remove the program
+## 21. How to remove the program
 
 1) If you turned on "Start with Windows", uncheck it in the menu.
 2) Close the program: right-click the icon → "Exit".
@@ -366,25 +565,44 @@ the first start in the new place.
 
 The program leaves nothing else on the computer.
 
-## 18. If something does not work
+## 22. If something does not work
 
-Nothing happens when I press the translation key:
-- is the program paused? (see section 11);
+Nothing happens when I press the translation, screenshot or live
+translation key:
+- is the program paused? (see section 15);
 - are both languages chosen: "From language" and "To language"?
 - another program may have taken the key — choose another one in
-   "Translation hotkey";
+   the menu;
 - is the program running? The "T" icon must be in the tray.
+
+PrtScr opens the Windows Snipping Tool instead of the Toolmach Lingua
+screenshot:\
+restart Toolmach Lingua or assign another key to the screenshot
+(section 9).
 
 The message "No text found" appears:
 - select a larger and more precise area;
 - the text must be in the "From language" language; if you do not know
-   the language, turn on "Detect text language".
+   the language, turn on "Detect text language";
+- for Chinese, Japanese, Korean and small text, try Windows OCR
+   (section 11).
 
 The translation is strange or has errors:
 - check that "From language" is set correctly;
 - select whole sentences: the translation is more accurate;
 - very small or stylized text is recognized worse; enlarge it if
-   you can.
+   you can;
+- try online translation via DeepL or Google (section 12).
+
+Live translation does not update:
+- the window with the text may be covered by another window — live
+   translation is paused until the window is visible;
+- check that "Pause" on the tab above the frame is not
+   pressed.
+
+Online translation does not work (a crossed-out letter or a
+crossed-out cloud in the title bar of the translation window):\
+see section 12.
 
 A black screen instead of the game:\
 the game runs in exclusive full-screen mode, which the program cannot
@@ -410,135 +628,7 @@ folder (see section 3).
 Error details are written to the toolmach.log file next to the
 program.
 
-## 19. Additional features
-
-19.1. Screenshot
-----------------
-
-Menu → "Screenshot" → "Take screenshot", or the PrtScr key
-(you can choose another one in "Screenshot hotkey").
-
-1) The screen freezes. Draw an area with the left mouse button;\
-   its size is shown in the corner of the frame.
-2) The frame can be moved and resized by the handles on its edges
-   and corners.
-3) To the right of the frame are the tools: pencil, line, arrow,
-   rectangle, marker (each with its own color), text, bubble,
-   "Translate area", filled rectangle and oval, blur and pixelate
-   (to hide data on the screenshot).
-4) Below the frame: "Close" (Esc), "Print" (Ctrl+P),
-   "Copy" (Ctrl+C), "Save" as PNG, JPEG or BMP (Ctrl+S)
-   and "Undo" (Ctrl+Z).
-Ctrl+A selects the whole screen.
-
-What you have drawn can be edited: click an object with no tool
-selected to move it, resize it or change its color. Double-click
-a text or a bubble to edit its text. Delete removes the object.
-With Shift, a line or an arrow snaps to 45°, and filled shapes
-become a square or a circle.
-
-Speech bubbles: six shapes — speech, caption, thought, thought oval,
-shout, whisper. Drag the yellow handle to move the tail; drag the
-blue circle to move the text inside the bubble. Shape, fill, border,
-font and text color are set in the "Bubble" panel. Until you
-choose a text color, the text is black or white, whichever is easier
-to read on the fill.
-
-Translation on a screenshot: while a screenshot is open, the
-translation key \~ turns on "Translate area". Draw around the
-text on the screenshot and a translation window appears. The
-"Paste onto screenshot" button in its title bar covers the area with
-a patch showing the translation. The patch is edited like a bubble.
-
-19.2. Live translation
-----------------------
-
-Translates an area where the text keeps changing: subtitles, game
-dialogue, chat messages. You do not need to press the translation
-key for every phrase.
-
-1) Press F9 or Menu → "Live translation" → "Start live translation".
-2) Draw around the area with text. A green frame stays around it.
-3) When the text in the area changes, the translation window
-   updates by itself.
-
-Above the frame there is a tab with the "Pause" and
-"Stop live translation" buttons. You can also stop by pressing the live
-translation key again or by closing the translation window. The
-translation window can be dragged to any convenient place.
-If the window with the text gets covered by another window or
-minimized, live translation pauses by itself and resumes when the
-window is visible again.
-
-"Check frequency": "Twice a second", "Once a second" (default)
-or "Every 2 seconds". The more often, the faster the translation,
-but the higher the load on the computer. The dot on the tab blinks
-at every check.
-Normal translation and screenshots work as usual during live
-translation.
-
-19.3. Text recognition: Windows OCR
------------------------------------
-
-Menu → "Text recognition": "Tesseract (built-in)" (default) or "Windows OCR".
-Windows OCR is built into Windows 10 and 11 and reads Chinese,
-Japanese and Korean better, as well as small and colored text in
-games. The choice applies to normal translation, live translation and
-translation on a screenshot.
-
-Windows OCR needs the text recognition package for the language you
-translate from: Windows Settings → Time & language → Language →
-"Add a language" → choose the language → "Install". The "Optical
-character recognition" option must be turned on.
-If the package is missing, Tesseract recognizes the text and the
-program shows a hint with the "Open language settings" button.
-
-An icon in the title bar of the translation window shows how the text
-was recognized (hover the mouse over it to see a hint).
-
-19.4. Online translation: DeepL and Google
-------------------------------------------
-
-Translation via DeepL or Google with your own API key. It is usually
-more accurate than offline translation, especially for long phrases.
-It is off by default.
-
-Important: with online translation, the recognized text is sent to
-DeepL or Google over the internet. The key owner — you — pays for
-the translation. The program warns you about this the first time
-you turn it on.
-
-How to turn it on:
-1) Menu → "Online translation" → "Keys…".
-2) Paste a DeepL or Google key, press "Check", then
-   "Save". The same window says where to get a key.
-3) Menu → "Online translation" → "DeepL" or "Google".
-
-Terms as of 15.12.2026 (may change):
-- Google — 500,000 characters a month free, then $20 per 1 million.
-   A Google Cloud account with billing details is required.
-- DeepL — a new key: 1,000,000 characters free once, then paid.
-   An old API Free key (ending in ":fx") — 500,000 characters
-   a month.
-One line of game dialogue is 50–150 characters. The same text is not
-sent twice.
-
-Keys are stored encrypted in settings.json and work only on this
-computer and in this Windows user account. After moving the folder,
-the keys must be entered again.
-
-If something goes wrong, the program translates offline as usual:
-- the letter "D" or "G" in the title bar of the translation window
-   means the service translated the text;
-- a crossed-out letter — the key was not accepted or the character
-   limit ran out; a hint appears with the "Switch to offline"
-   and "Keys…" buttons, and the menu shows a red
-   "key not accepted" mark next to the service;
-- a crossed-out cloud — no internet or a service error.
-To go back to offline translation: Menu → "Online translation" →
-"Offline (built-in)".
-
-## 20. Author and license
+## 23. Author and license
 
 - Author: Wizardsl
 - Email: toolmachlingua@gmail.com
@@ -547,6 +637,7 @@ To go back to offline translation: Menu → "Online translation" →
 Found a bug or have an idea? Write an email and, if possible, attach
 the toolmach.log file and a screenshot.
 
+License: Toolmach Lingua — Freeware License (free program).
 The program is free, including for work and commercial use.
 You may share the unmodified archive free of charge; selling or
 modifying the program is not allowed.
@@ -581,13 +672,13 @@ Toolmach Lingua is free. If it is useful to you, you can support the author:
 
 VirusTotal report for the archive:
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/46dfa12f8ed899b93662d55bf33655d3a3e8d4960250983029577cf168d192f2)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/972c92f11cdea26c550215f33d300597316919401fba7f08bd88f597adea70c9)
 
-File: `Toolmach_0.19.3_portable.zip`  
-SHA-256: `46dfa12f8ed899b93662d55bf33655d3a3e8d4960250983029577cf168d192f2`
+File: `Toolmach_0.19.5_portable.zip`  
+SHA-256: `972c92f11cdea26c550215f33d300597316919401fba7f08bd88f597adea70c9`
 
 Check the hash in PowerShell:
 
 ```powershell
-Get-FileHash .\Toolmach_0.19.3_portable.zip -Algorithm SHA256
+Get-FileHash .\Toolmach_0.19.5_portable.zip -Algorithm SHA256
 ```
