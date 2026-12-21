@@ -6,13 +6,13 @@
 
 Руководство пользователя
 
-Версия программы: 0.21.12  
+Версия программы: 0.21.13  
 Сайт: https://toolmach.click  
 Почта автора: toolmachlingua@gmail.com
 
 ## Скачать
 
-Скачайте портативный архив `Toolmach_0.21.12_portable.zip` на странице [Releases](../../releases/latest).
+Скачайте портативный архив `Toolmach_0.21.13_portable.zip` на странице [Releases](../../releases/latest).
 
 ## Содержание
 
@@ -734,13 +734,13 @@ Windows её не узнаёт. Если антивирус удалил фай�
 
 Отчёт VirusTotal для архива:
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/31fe0c307d03ac60f489758400deea5c918785ef116da674c27429ba82f193b7)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/d1db0cd1e6fe25d0e78f8dd74808149f7e99f01065f867cc9fbe569690711496)
 
-Файл: `Toolmach_0.21.12_portable.zip`  
-SHA-256: `31fe0c307d03ac60f489758400deea5c918785ef116da674c27429ba82f193b7`
+Файл: `Toolmach_0.21.13_portable.zip`  
+SHA-256: `d1db0cd1e6fe25d0e78f8dd74808149f7e99f01065f867cc9fbe569690711496`
 
 Проверить хеш в PowerShell:
 
 ```powershell
-Get-FileHash .\Toolmach_0.21.12_portable.zip -Algorithm SHA256
+Get-FileHash .\Toolmach_0.21.13_portable.zip -Algorithm SHA256
 ```
