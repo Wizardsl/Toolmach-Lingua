@@ -6,13 +6,13 @@
 
 User guide
 
-Program version: 0.19.5  
+Program version: 0.21.12  
 Website: https://toolmach.click  
 Author's email: toolmachlingua@gmail.com
 
 ## Download
 
-Download the portable archive `Toolmach_0.19.5_portable.zip` from the [Releases](../../releases/latest) page.
+Download the portable archive `Toolmach_0.21.12_portable.zip` from the [Releases](../../releases/latest) page.
 
 ## Contents
 
@@ -30,15 +30,16 @@ Download the portable archive `Toolmach_0.19.5_portable.zip` from the [Releases]
 12. [Online translation: DeepL and Google](#12-online-translation-deepl-and-google)
 13. [Program menu](#13-program-menu)
 14. [Colors and your own color schemes](#14-colors-and-your-own-color-schemes)
-15. [Pause](#15-pause)
-16. [Program updates](#16-program-updates)
-17. [File check](#17-file-check)
-18. [Where data is stored](#18-where-data-is-stored)
-19. [Resetting the settings](#19-resetting-the-settings)
-20. [Moving to another computer or a USB drive](#20-moving-to-another-computer-or-a-usb-drive)
-21. [How to remove the program](#21-how-to-remove-the-program)
-22. [If something does not work](#22-if-something-does-not-work)
-23. [Author and license](#23-author-and-license)
+15. [Themes and the Catish language](#15-themes-and-the-catish-language)
+16. [Pause](#16-pause)
+17. [Program updates](#17-program-updates)
+18. [File check](#18-file-check)
+19. [Where data is stored](#19-where-data-is-stored)
+20. [Resetting the settings](#20-resetting-the-settings)
+21. [Moving to another computer or a USB drive](#21-moving-to-another-computer-or-a-usb-drive)
+22. [How to remove the program](#22-how-to-remove-the-program)
+23. [If something does not work](#23-if-something-does-not-work)
+24. [Author and license](#24-author-and-license)
 
 ## 1. What the program does
 
@@ -173,6 +174,8 @@ Good to know:
 
 The chosen languages apply to all features: translating an area,
 translation on a screenshot and live translation.
+
+"To language" also has "Catish" (see section 15).
 
 ## 6. Translating a screen area: step by step
 
@@ -387,9 +390,14 @@ click outside it or press Esc. Settings are saved automatically.
 
 - "Translation font size" — the text size in the translation window (8 to 24).
 
-- "Color" — ready-made color schemes for the translation window
+- "Translation window color" — ready-made color schemes for the translation window
    and the selection frame, your own schemes and "Customize colors…"
    (see section 14).
+   In a cat theme the item is grey with the "(set by theme)" mark: the
+   colors are set by the theme.
+
+- "Themes" — "Standard", "Kitty (dark)", "Kitty (light)", "No cat"
+   and "Remove theme" (see section 15).
 
 - "Screenshot" — "Take screenshot" and "Screenshot hotkey": PrtScr or
    a custom key (see section 9).
@@ -409,9 +417,9 @@ click outside it or press Esc. Settings are saved automatically.
 
 - "Toolmach Lingua update" — automatic update checks ("Once an hour",
    "Once a day", "Once a week" or "Once a month")
-   and a manual check (see section 16).
+   and a manual check (see section 17).
 
-- "Check files (internet required)" — checks the program files (see section 17).
+- "Check files (internet required)" — checks the program files (see section 18).
 
 - "About Toolmach Lingua" — version, author, license, components used,
    "User guide" (this guide) and the "Version history" link.
@@ -436,10 +444,14 @@ key, "Cancel" — keep the old one.
 
 ## 14. Colors and your own color schemes
 
-Ready-made schemes: menu → "Color" → choose a scheme
+Ready-made schemes: menu → "Translation window color" → choose a scheme
 (for example, "White background, black text").
 
-Your own schemes: menu → "Color" → "Customize colors…".
+Your own schemes: menu → "Translation window color" → "Customize colors…".
+
+In a cat theme the colors are set by the theme, and this item is
+unavailable (see section 15). Your schemes are kept and come back when
+you choose "Standard".
 
 The window sets four colors:
 - Selection frame — the color of the frame you draw with the mouse;
@@ -479,7 +491,77 @@ Other buttons:
 You can have up to three own schemes. When you try to save a fourth
 one, the program offers to replace one of the existing ones.
 
-## 15. Pause
+## 15. Themes and the Catish language
+
+A theme changes the look of the program: the tray menu, the
+translation window, the program windows and the tray icon.
+
+How to choose a theme: menu → "Themes":
+- "Standard" — the usual look of the program (blue window title
+   bars).
+- "Kitty (dark)" — dark windows with a ginger frame, grey cats.
+- "Kitty (light)" — light windows with a pink frame, ginger cats.
+
+Themes that are not downloaded yet are marked "download". A theme is
+downloaded once (about 5–6 MB), an internet connection is needed.
+While it downloads, a window with percentages is shown. Themes are
+stored in the themes folder next to the program.
+
+What changes in a cat theme:
+- the tray menu — in the theme colors, paw prints run from "Exit" to
+   the edge, "About Toolmach Lingua" has a kitty icon;
+- the tray icon — a cat face (grey while paused);
+- the translation window — with ears on the title bar, scratches, paw
+   prints at the bottom, a picture in the lower right corner and a cat
+   sitting on the window frame (a different one each time);
+- the program windows (questions, downloads, "About Toolmach Lingua"
+   and others) — in the theme colors, with ears, paw prints and a cat
+   on the frame;
+- the colors of the translation window are set by the theme, so
+   "Translation window color" is unavailable.
+
+"No cat" — no cat sits on the window frames. The ears, paw prints,
+corner picture and scratches stay. The item works only in a cat theme.
+Hover the mouse over it to see a hint.
+
+"Remove theme" — remove a downloaded theme and free disk space. If you
+remove the theme that is currently selected, the program returns to
+"Standard". You can download the theme again at any time.
+
+The Catish language:
+
+The menu "Translation language" → "To language" has "Catish" (flag:\
+grey, white and ginger stripes with a paw). It works with any look:
+- in "Kitty (dark)" — grey kitties, in "Kitty (light)" — ginger ones;
+- in "Standard" — ginger kitties. If no cat theme is downloaded yet,
+   "Catish" is marked "download": the program downloads a small set of
+   kitties (about 1 MB, an internet connection is needed).
+Translation into Catish:
+- every word is replaced with a kitty; the same word always becomes
+   the same kitty;
+- punctuation marks and line breaks stay in place;
+- the word "Pikabu" and links to Pikabu become a special Pikabu
+   kitty;
+- at the bottom of the window there is a random cat motto, a new one
+   each time;
+- "Translation font size" is unavailable meanwhile: the kitties have
+   a fixed size;
+- copying (Ctrl+C or right click) puts 🐱 in place of every word on
+   the clipboard;
+- after the download no internet is needed: the kitties are stored in
+   the program;
+- it works everywhere: area translation, translation on a screenshot
+   and live translation.
+
+Catish is of no use at all, only joy.
+
+To go back to normal translation, choose another language in
+"To language".
+If you choose "Standard" while Catish is on, the program restores the
+language that was chosen before Catish. You can turn Catish on again
+in "To language"; the look does not change.
+
+## 16. Pause
 
 A double click with the left button on the tray icon pauses the
 program: the translation, screenshot and live translation keys do
@@ -488,7 +570,7 @@ turns the program back on.
 When you hover the mouse over the icon, the tooltip shows that the
 program is paused.
 
-## 16. Program updates
+## 17. Program updates
 
 Menu → "Toolmach Lingua update":
 - "Automatic update check (internet required)" — the program checks for a new version by
@@ -507,7 +589,7 @@ What changed in the new version: the "What's new in this version?" link in the
 window after the update, or "Version history" in the "About Toolmach Lingua"
 window.
 
-## 17. File check
+## 18. File check
 
 Menu → "Check files (internet required)".
 The program checks its files, translation models and language files
@@ -516,11 +598,13 @@ suddenly stopped working or works with errors.
 On every start the program also does a quick offline check and tells
 you if something is wrong.
 
-## 18. Where data is stored
+## 19. Where data is stored
 
 Everything is in the program folder, next to Toolmach.exe:
 - settings.json — your settings;
 - toolmach.log — the work log (useful when reporting a bug);
+- themes — downloaded themes and the kitties of the Catish language
+   (see section 15);
 - python, models, tessdata — the translation helper, translation
    models and text recognition files (downloaded automatically).
    The program has its own Python in its folder: it does not use or
@@ -539,7 +623,7 @@ translation run on your computer.
 The exception is online translation (see section 12):\
 with it, the recognized text is sent to DeepL or Google.
 
-## 19. Resetting the settings
+## 20. Resetting the settings
 
 1) Close the program: right-click the icon → "Exit".
 2) Delete the settings.json file in the program folder.
@@ -548,7 +632,7 @@ with it, the recognized text is sent to DeepL or Google.
 All settings return to their defaults; your own color schemes and
 online translation keys are deleted. Downloaded languages stay.
 
-## 20. Moving to another computer or a USB drive
+## 21. Moving to another computer or a USB drive
 
 Close the program and copy the whole Toolmach folder.
 Settings and downloaded languages move with it, nothing has to be
@@ -556,7 +640,7 @@ downloaded again. Online translation keys must be entered again on
 the new computer (see section 12). If "Start with Windows" was on, the
 path is updated on the first start in the new place.
 
-## 21. How to remove the program
+## 22. How to remove the program
 
 1) If you turned on "Start with Windows", uncheck it in the menu.
 2) Close the program: right-click the icon → "Exit".
@@ -565,11 +649,11 @@ path is updated on the first start in the new place.
 
 The program leaves nothing else on the computer.
 
-## 22. If something does not work
+## 23. If something does not work
 
 Nothing happens when I press the translation, screenshot or live
 translation key:
-- is the program paused? (see section 15);
+- is the program paused? (see section 16);
 - are both languages chosen: "From language" and "To language"?
 - another program may have taken the key — choose another one in
    the menu;
@@ -628,7 +712,7 @@ folder (see section 3).
 Error details are written to the toolmach.log file next to the
 program.
 
-## 23. Author and license
+## 24. Author and license
 
 - Author: Wizardsl
 - Email: toolmachlingua@gmail.com
@@ -672,13 +756,13 @@ Toolmach Lingua is free. If it is useful to you, you can support the author:
 
 VirusTotal report for the archive:
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/972c92f11cdea26c550215f33d300597316919401fba7f08bd88f597adea70c9)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/31fe0c307d03ac60f489758400deea5c918785ef116da674c27429ba82f193b7)
 
-File: `Toolmach_0.19.5_portable.zip`  
-SHA-256: `972c92f11cdea26c550215f33d300597316919401fba7f08bd88f597adea70c9`
+File: `Toolmach_0.21.12_portable.zip`  
+SHA-256: `31fe0c307d03ac60f489758400deea5c918785ef116da674c27429ba82f193b7`
 
 Check the hash in PowerShell:
 
 ```powershell
-Get-FileHash .\Toolmach_0.19.5_portable.zip -Algorithm SHA256
+Get-FileHash .\Toolmach_0.21.12_portable.zip -Algorithm SHA256
 ```
