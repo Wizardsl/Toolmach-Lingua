@@ -6,13 +6,13 @@
 
 Руководство пользователя
 
-Версия программы: 0.21.14  
+Версия программы: 0.22.0  
 Сайт: https://toolmach.click  
 Почта автора: toolmachlingua@gmail.com
 
 ## Скачать
 
-Скачайте портативный архив `Toolmach_0.21.14_portable.zip` на странице [Releases](../../releases/latest).
+Скачайте портативный архив `Toolmach_0.22.0_portable.zip` на странице [Releases](../../releases/latest).
 
 ## Содержание
 
@@ -251,12 +251,27 @@ Português, Polski, Čeština, Türkçe, Bahasa Indonesia, Tiếng Việt,
    маркер (у каждого свой цвет), текст, баббл, «Перевести область»,
    закрашенные прямоугольник и овал, размытие и пиксели (чтобы
    скрыть данные на снимке).
+   Внизу панели — «Отменить» (Ctrl+Z) и ластик: щелчок или мазок
+   по объекту удаляет его.
 4) Под рамкой — «Закрыть» (Esc), «Печать» (Ctrl+P),
-   «Копировать» (Ctrl+C), «Сохранить» в PNG, JPEG или BMP (Ctrl+S)
-   и «Отменить» (Ctrl+Z).
+   «Копировать» (Ctrl+C) и «Сохранить» в PNG, JPEG или BMP (Ctrl+S).\
+   «Копировать» копирует снимок выделенной области, потом вставьте
+   его в чат или документ: Ctrl+V.
 Ctrl+A выделяет весь экран.
 Стрелки двигают рамку на 1 пиксель, Shift + стрелка меняет её
 размер. Если выделен нарисованный объект, стрелки двигают его.
+
+Прошлые области: программа помнит 10 последних областей снимка, даже
+после перезапуска.
+
+- Колесо мыши сразу после PrtScr листает их, у рамки виден номер.
+   Листать можно, пока вы не тронули рамку и не выбрали инструмент.
+
+- Двойное нажатие PrtScr сразу выделяет последнюю область. Удобно,
+   когда нужно много снимков одного и того же места, например кадров
+   из видео.
+
+Если выбрана своя кнопка снимка, дважды нажимайте её.
 
 Правка нарисованного: щёлкните по объекту без выбранного
 инструмента — его можно двигать, растягивать, менять цвет.
@@ -734,13 +749,13 @@ Windows её не узнаёт. Если антивирус удалил фай�
 
 Отчёт VirusTotal для архива:
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/ecc0a7ee8da412fcf4def12c90b03aa36df360c8765a69f319b87d6717f4b267)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/03e632ce2b50b8f03c993378f19e5a2f0c8b5d1c2571664fce3310c3040b1247)
 
-Файл: `Toolmach_0.21.14_portable.zip`  
-SHA-256: `ecc0a7ee8da412fcf4def12c90b03aa36df360c8765a69f319b87d6717f4b267`
+Файл: `Toolmach_0.22.0_portable.zip`  
+SHA-256: `03e632ce2b50b8f03c993378f19e5a2f0c8b5d1c2571664fce3310c3040b1247`
 
 Проверить хеш в PowerShell:
 
 ```powershell
-Get-FileHash .\Toolmach_0.21.14_portable.zip -Algorithm SHA256
+Get-FileHash .\Toolmach_0.22.0_portable.zip -Algorithm SHA256
 ```

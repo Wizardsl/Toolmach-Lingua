@@ -6,13 +6,13 @@
 
 User guide
 
-Program version: 0.21.14  
+Program version: 0.22.0  
 Website: https://toolmach.click  
 Author's email: toolmachlingua@gmail.com
 
 ## Download
 
-Download the portable archive `Toolmach_0.21.14_portable.zip` from the [Releases](../../releases/latest) page.
+Download the portable archive `Toolmach_0.22.0_portable.zip` from the [Releases](../../releases/latest) page.
 
 ## Contents
 
@@ -255,12 +255,28 @@ How to take a screenshot: the PrtScr key or Menu → "Screenshot" →
    rectangle, marker (each with its own color), text, bubble,
    "Translate area", filled rectangle and oval, blur and pixelate
    (to hide data on the screenshot).
+   At the bottom of the panel: "Undo" (Ctrl+Z) and the eraser:\
+   click or swipe over an object to delete it.
 4) Below the frame: "Close" (Esc), "Print" (Ctrl+P),
-   "Copy" (Ctrl+C), "Save" as PNG, JPEG or BMP (Ctrl+S)
-   and "Undo" (Ctrl+Z).
+   "Copy" (Ctrl+C) and "Save" as PNG, JPEG or BMP (Ctrl+S).\
+   "Copy" copies the screenshot of the selected area; then
+   paste it into a chat or document with Ctrl+V.
 Ctrl+A selects the whole screen.
 Arrow keys move the frame by 1 pixel, Shift + arrow resizes it.
 If a drawn object is selected, the arrows move that object.
+
+Previous areas: the program remembers the last 10 screenshot areas,
+even after a restart.
+
+- The mouse wheel right after PrtScr scrolls through them; the number
+   is shown at the frame. You can scroll until you touch the frame or
+   choose a tool.
+
+- Double press of PrtScr selects the last area right away. Handy when
+   you need many screenshots of the same place, for example video
+   frames.
+
+If you have chosen your own screenshot key, double-press that key.
 
 Editing what you have drawn: click an object with no tool selected
 to move it, resize it or change its color. Double-click a text or
@@ -756,13 +772,13 @@ Toolmach Lingua is free. If it is useful to you, you can support the author:
 
 VirusTotal report for the archive:
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/ecc0a7ee8da412fcf4def12c90b03aa36df360c8765a69f319b87d6717f4b267)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/03e632ce2b50b8f03c993378f19e5a2f0c8b5d1c2571664fce3310c3040b1247)
 
-File: `Toolmach_0.21.14_portable.zip`  
-SHA-256: `ecc0a7ee8da412fcf4def12c90b03aa36df360c8765a69f319b87d6717f4b267`
+File: `Toolmach_0.22.0_portable.zip`  
+SHA-256: `03e632ce2b50b8f03c993378f19e5a2f0c8b5d1c2571664fce3310c3040b1247`
 
 Check the hash in PowerShell:
 
 ```powershell
-Get-FileHash .\Toolmach_0.21.14_portable.zip -Algorithm SHA256
+Get-FileHash .\Toolmach_0.22.0_portable.zip -Algorithm SHA256
 ```
