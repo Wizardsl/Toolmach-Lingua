@@ -6,13 +6,13 @@
 
 User guide
 
-Program version: 0.22.1  
+Program version: 0.23.1  
 Website: https://toolmach.click  
 Author's email: toolmachlingua@gmail.com
 
 ## Download
 
-Download the portable archive `Toolmach_0.22.1_portable.zip` from the [Releases](../../releases/latest) page.
+Download the portable archive `Toolmach_0.23.1_portable.zip` from the [Releases](../../releases/latest) page.
 
 ## Contents
 
@@ -26,20 +26,21 @@ Download the portable archive `Toolmach_0.22.1_portable.zip` from the [Releases]
 8. [Translation window](#8-translation-window)
 9. [Screenshot](#9-screenshot)
 10. [Live translation](#10-live-translation)
-11. [Text recognition: Tesseract and Windows OCR](#11-text-recognition-tesseract-and-windows-ocr)
-12. [Online translation: DeepL and Google](#12-online-translation-deepl-and-google)
-13. [Program menu](#13-program-menu)
-14. [Colors and your own color schemes](#14-colors-and-your-own-color-schemes)
-15. [Themes and the Catish language](#15-themes-and-the-catish-language)
-16. [Pause](#16-pause)
-17. [Program updates](#17-program-updates)
-18. [File check](#18-file-check)
-19. [Where data is stored](#19-where-data-is-stored)
-20. [Resetting the settings](#20-resetting-the-settings)
-21. [Moving to another computer or a USB drive](#21-moving-to-another-computer-or-a-usb-drive)
-22. [How to remove the program](#22-how-to-remove-the-program)
-23. [If something does not work](#23-if-something-does-not-work)
-24. [Author and license](#24-author-and-license)
+11. [Chat reply translation](#11-chat-reply-translation)
+12. [Text recognition: Tesseract and Windows OCR](#12-text-recognition-tesseract-and-windows-ocr)
+13. [Online translation: DeepL and Google](#13-online-translation-deepl-and-google)
+14. [Program menu](#14-program-menu)
+15. [Colors and your own color schemes](#15-colors-and-your-own-color-schemes)
+16. [Themes and the Catish language](#16-themes-and-the-catish-language)
+17. [Pause](#17-pause)
+18. [Program updates](#18-program-updates)
+19. [File check](#19-file-check)
+20. [Where data is stored](#20-where-data-is-stored)
+21. [Resetting the settings](#21-resetting-the-settings)
+22. [Moving to another computer or a USB drive](#22-moving-to-another-computer-or-a-usb-drive)
+23. [How to remove the program](#23-how-to-remove-the-program)
+24. [If something does not work](#24-if-something-does-not-work)
+25. [Author and license](#25-author-and-license)
 
 ## 1. What the program does
 
@@ -61,17 +62,21 @@ Main features:
    translates the text as soon as it changes: subtitles, game
    dialogue, chat (section 10).
 
+- Chat reply translation — write in your own language, and the other
+   person gets a translation (section 11).
+
 - Two ways to recognize text — the built-in Tesseract and Windows
    OCR, which reads Chinese, Japanese, Korean and small text better
-   (section 11).
+   (section 12).
 
 - Online translation via DeepL or Google with your own key —
-   optional, usually more accurate for long phrases (section 12).
+   optional, usually more accurate for long phrases (section 13).
 
 Default keys (any of them can be changed in the menu):
 - \~ — translate an area;
 - PrtScr — screenshot;
-- F9 — live translation (on and off).
+- F9 — live translation (on and off);
+- F8 — chat reply translation.
 The same combination cannot be assigned to two features.
 
 Also:
@@ -97,7 +102,7 @@ Português, Polski, Čeština, Türkçe, Bahasa Indonesia, Tiếng Việt,
 - Internet is needed only to download languages and updates and to
    check files. Translation itself works offline.
 - Online translation via DeepL or Google needs
-   the internet (see section 12).
+   the internet (see section 13).
 
 ## 3. How to start the program
 
@@ -141,7 +146,7 @@ Step 3. If Windows shows a blue window "Windows protected your PC":\
    with the mouse from that pop-up onto the taskbar.
 
 3) All features and settings are in the program menu: RIGHT-click
-   the "T" icon in the tray (see section 13).
+   the "T" icon in the tray (see section 14).
 
 ## 5. Choosing languages
 
@@ -175,7 +180,7 @@ Good to know:
 The chosen languages apply to all features: translating an area,
 translation on a screenshot and live translation.
 
-"To language" also has "Catish" (see section 15).
+"To language" also has "Catish" (see section 16).
 
 ## 6. Translating a screen area: step by step
 
@@ -237,9 +242,9 @@ translation is more convenient (section 10).
 - Close: click outside the window, press Esc or click the cross
    in the title bar.
 
-Icons in the title bar show how the text was recognized (section 11)
+Icons in the title bar show how the text was recognized (section 12)
 and who translated it — the offline model, DeepL or Google
-(section 12). Hover the mouse over an icon to see a hint.
+(section 13). Hover the mouse over an icon to see a hint.
 
 ## 9. Screenshot
 
@@ -325,7 +330,34 @@ You can choose another key in the menu → "Live translation" →
 Normal translation and screenshots work as usual during live
 translation.
 
-## 11. Text recognition: Tesseract and Windows OCR
+## 11. Chat reply translation
+
+Write in your own language, and the other person gets a translation.
+
+1) Click the chat field where you usually type messages.
+2) Press the reply hotkey (F8 by default). The “Reply” window opens.
+3) Write in your language: the translation appears below.
+4) Press Enter: the translation is pasted into the chat field. Toolmach
+   does not send it — send the message yourself.
+
+Choose the languages at the bottom of the window: “From language” is the
+one you write in, “To language” is the one the other person reads. A
+language marked “download” is downloaded as soon as you choose it. The
+language pair you choose here is used only for chat replies. The
+language pair for screen translation does not change.
+
+Shift + Enter starts a new line, Esc closes the window without pasting.
+
+If the translation was not pasted, it is already copied: click the chat
+field and press Ctrl + V. It replaces whatever you copied before.
+
+You can choose another hotkey in the menu: “Chat reply translation →
+Reply hotkey”.
+
+Games in exclusive full-screen mode are not supported — switch the game
+to windowed or borderless window mode.
+
+## 12. Text recognition: Tesseract and Windows OCR
 
 Before translating, the program recognizes the text in the picture.
 The method is chosen in the menu → "Text recognition":
@@ -347,7 +379,7 @@ program shows a hint with the "Open language settings" button.
 An icon in the title bar of the translation window shows how the text
 was recognized (hover the mouse over it to see a hint).
 
-## 12. Online translation: DeepL and Google
+## 13. Online translation: DeepL and Google
 
 Translation via DeepL or Google with your own API key. It is usually
 more accurate than offline translation, especially for long phrases.
@@ -389,7 +421,7 @@ Icons in the title bar:
 To go back to offline translation: Menu → "Online translation" →
 "Offline (built-in)".
 
-## 13. Program menu
+## 14. Program menu
 
 The menu opens when you right-click the "T" icon in the tray.
 Selected items are marked with a check mark. The menu closes when you
@@ -408,12 +440,12 @@ click outside it or press Esc. Settings are saved automatically.
 
 - "Translation window color" — ready-made color schemes for the translation window
    and the selection frame, your own schemes and "Customize colors…"
-   (see section 14).
+   (see section 15).
    In a cat theme the item is grey with the "(set by theme)" mark: the
    colors are set by the theme.
 
 - "Themes" — "Standard", "Kitty (dark)", "Kitty (light)", "No cat"
-   and "Remove theme" (see section 15).
+   and "Remove theme" (see section 16).
 
 - "Screenshot" — "Take screenshot" and "Screenshot hotkey": PrtScr or
    a custom key (see section 9).
@@ -422,10 +454,13 @@ click outside it or press Esc. Settings are saved automatically.
    (F9 or a custom one), check frequency and description
    (see section 10).
 
-- "Text recognition" — Tesseract or Windows OCR (see section 11).
+- "Chat reply translation" — "Reply hotkey" (F8 or a custom one),
+   "About reply translation" (see section 11).
+
+- "Text recognition" — Tesseract or Windows OCR (see section 12).
 
 - "Online translation" — offline, DeepL or Google, keys
-   (see section 12).
+   (see section 13).
 
 - "Start with Windows" — the program starts by itself when you sign in
    to Windows. If you move the program folder, the path is updated on
@@ -433,9 +468,9 @@ click outside it or press Esc. Settings are saved automatically.
 
 - "Toolmach Lingua update" — automatic update checks ("Once an hour",
    "Once a day", "Once a week" or "Once a month")
-   and a manual check (see section 17).
+   and a manual check (see section 18).
 
-- "Check files (internet required)" — checks the program files (see section 18).
+- "Check files (internet required)" — checks the program files (see section 19).
 
 - "About Toolmach Lingua" — version, author, license, components used,
    "User guide" (this guide) and the "Version history" link.
@@ -444,7 +479,7 @@ click outside it or press Esc. Settings are saved automatically.
 
 - "Exit" — close the program.
 
-Custom key (for translation, screenshot and live translation).
+Custom key (for translation, screenshot, live translation and chat reply).
 In the "Custom key" window simply press the key or combination
 you want: up to two modifier keys (Ctrl, Alt, Shift, Win) and one
 main key or mouse button (middle, side buttons).
@@ -458,7 +493,7 @@ These cannot be assigned:
 "Assign" — save, "Reset to \~" — return the default
 key, "Cancel" — keep the old one.
 
-## 14. Colors and your own color schemes
+## 15. Colors and your own color schemes
 
 Ready-made schemes: menu → "Translation window color" → choose a scheme
 (for example, "White background, black text").
@@ -466,7 +501,7 @@ Ready-made schemes: menu → "Translation window color" → choose a scheme
 Your own schemes: menu → "Translation window color" → "Customize colors…".
 
 In a cat theme the colors are set by the theme, and this item is
-unavailable (see section 15). Your schemes are kept and come back when
+unavailable (see section 16). Your schemes are kept and come back when
 you choose "Standard".
 
 The window sets four colors:
@@ -507,7 +542,7 @@ Other buttons:
 You can have up to three own schemes. When you try to save a fourth
 one, the program offers to replace one of the existing ones.
 
-## 15. Themes and the Catish language
+## 16. Themes and the Catish language
 
 A theme changes the look of the program: the tray menu, the
 translation window, the program windows and the tray icon.
@@ -577,7 +612,7 @@ If you choose "Standard" while Catish is on, the program restores the
 language that was chosen before Catish. You can turn Catish on again
 in "To language"; the look does not change.
 
-## 16. Pause
+## 17. Pause
 
 A double click with the left button on the tray icon pauses the
 program: the translation, screenshot and live translation keys do
@@ -586,7 +621,7 @@ turns the program back on.
 When you hover the mouse over the icon, the tooltip shows that the
 program is paused.
 
-## 17. Program updates
+## 18. Program updates
 
 Menu → "Toolmach Lingua update":
 - "Automatic update check (internet required)" — the program checks for a new version by
@@ -605,7 +640,7 @@ What changed in the new version: the "What's new in this version?" link in the
 window after the update, or "Version history" in the "About Toolmach Lingua"
 window.
 
-## 18. File check
+## 19. File check
 
 Menu → "Check files (internet required)".
 The program checks its files, translation models and language files
@@ -614,13 +649,13 @@ suddenly stopped working or works with errors.
 On every start the program also does a quick offline check and tells
 you if something is wrong.
 
-## 19. Where data is stored
+## 20. Where data is stored
 
 Everything is in the program folder, next to Toolmach.exe:
 - settings.json — your settings;
 - toolmach.log — the work log (useful when reporting a bug);
 - themes — downloaded themes and the kitties of the Catish language
-   (see section 15);
+   (see section 16);
 - python, models, tessdata — the translation helper, translation
    models and text recognition files (downloaded automatically).
    The program has its own Python in its folder: it does not use or
@@ -636,10 +671,10 @@ folder. The only exception is the startup entry, if you turned on
 "Start with Windows" yourself.
 The texts you translate are not sent anywhere: recognition and
 translation run on your computer.
-The exception is online translation (see section 12):\
+The exception is online translation (see section 13):\
 with it, the recognized text is sent to DeepL or Google.
 
-## 20. Resetting the settings
+## 21. Resetting the settings
 
 1) Close the program: right-click the icon → "Exit".
 2) Delete the settings.json file in the program folder.
@@ -648,15 +683,15 @@ with it, the recognized text is sent to DeepL or Google.
 All settings return to their defaults; your own color schemes and
 online translation keys are deleted. Downloaded languages stay.
 
-## 21. Moving to another computer or a USB drive
+## 22. Moving to another computer or a USB drive
 
 Close the program and copy the whole Toolmach folder.
 Settings and downloaded languages move with it, nothing has to be
 downloaded again. Online translation keys must be entered again on
-the new computer (see section 12). If "Start with Windows" was on, the
+the new computer (see section 13). If "Start with Windows" was on, the
 path is updated on the first start in the new place.
 
-## 22. How to remove the program
+## 23. How to remove the program
 
 1) If you turned on "Start with Windows", uncheck it in the menu.
 2) Close the program: right-click the icon → "Exit".
@@ -665,11 +700,11 @@ path is updated on the first start in the new place.
 
 The program leaves nothing else on the computer.
 
-## 23. If something does not work
+## 24. If something does not work
 
 Nothing happens when I press the translation, screenshot or live
 translation key:
-- is the program paused? (see section 16);
+- is the program paused? (see section 17);
 - are both languages chosen: "From language" and "To language"?
 - another program may have taken the key — choose another one in
    the menu;
@@ -685,14 +720,14 @@ The message "No text found" appears:
 - the text must be in the "From language" language; if you do not know
    the language, turn on "Detect text language";
 - for Chinese, Japanese, Korean and small text, try Windows OCR
-   (section 11).
+   (section 12).
 
 The translation is strange or has errors:
 - check that "From language" is set correctly;
 - select whole sentences: the translation is more accurate;
 - very small or stylized text is recognized worse; enlarge it if
    you can;
-- try online translation via DeepL or Google (section 12).
+- try online translation via DeepL or Google (section 13).
 
 Live translation does not update:
 - the window with the text may be covered by another window — live
@@ -702,7 +737,7 @@ Live translation does not update:
 
 Online translation does not work (a crossed-out letter or a
 crossed-out cloud in the title bar of the translation window):\
-see section 12.
+see section 13.
 
 A black screen instead of the game:\
 the game runs in exclusive full-screen mode, which the program cannot
@@ -728,7 +763,7 @@ folder (see section 3).
 Error details are written to the toolmach.log file next to the
 program.
 
-## 24. Author and license
+## 25. Author and license
 
 - Author: Wizardsl
 - Email: toolmachlingua@gmail.com
@@ -772,13 +807,15 @@ Toolmach Lingua is free. If it is useful to you, you can support the author:
 
 VirusTotal report for the archive:
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/602448cb96d5fa5694975b5c46a5798423d613221cfe15b7d6d6deab3297d0dd)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/e76c384ba31e77f39fae7d5a54496b627e2e5bd9a17fdee7626899e227583e41)
 
-File: `Toolmach_0.22.1_portable.zip`  
-SHA-256: `602448cb96d5fa5694975b5c46a5798423d613221cfe15b7d6d6deab3297d0dd`
+In this version only one antivirus, Bkav Pro, reports the archive. We believe this is a false positive and have written to Bkav.
+
+File: `Toolmach_0.23.1_portable.zip`  
+SHA-256: `e76c384ba31e77f39fae7d5a54496b627e2e5bd9a17fdee7626899e227583e41`
 
 Check the hash in PowerShell:
 
 ```powershell
-Get-FileHash .\Toolmach_0.22.1_portable.zip -Algorithm SHA256
+Get-FileHash .\Toolmach_0.23.1_portable.zip -Algorithm SHA256
 ```
