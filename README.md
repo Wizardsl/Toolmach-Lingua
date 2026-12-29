@@ -6,13 +6,13 @@
 
 User guide
 
-Program version: 0.23.2  
+Program version: 0.23.3  
 Website: https://toolmach.click  
 Author's email: toolmachlingua@gmail.com
 
 ## Download
 
-Download the portable archive `Toolmach_0.23.2_portable.zip` from the [Releases](../../releases/latest) page.
+Download the portable archive `Toolmach_0.23.3_portable.zip` from the [Releases](../../releases/latest) page.
 
 ## Contents
 
@@ -230,6 +230,9 @@ translation is more convenient (section 10).
 
 ## 8. Translation window
 
+- Where the window appears: below the selected text. If there is not
+   enough room below, it appears above the text, and if there is no room
+   there either, to the right or to the left.
 - Select part of the translation with the left mouse button, as in
    normal text. Ctrl+C copies the selection.
 - Right-click (without moving the mouse):\
@@ -354,8 +357,10 @@ field and press Ctrl + V. It replaces whatever you copied before.
 You can choose another hotkey in the menu: “Chat reply translation →
 Reply hotkey”.
 
-Games in exclusive full-screen mode are not supported — switch the game
-to windowed or borderless window mode.
+If the game runs in full screen, set the same resolution in its settings
+as your monitor has. The screen may flicker once when you translate,
+this is normal. If the game shrinks to a window or you see a black
+screen instead of it, switch it to windowed or borderless window mode.
 
 ## 12. Text recognition: Tesseract and Windows OCR
 
@@ -444,8 +449,9 @@ click outside it or press Esc. Settings are saved automatically.
    In a cat theme the item is grey with the "(set by theme)" mark: the
    colors are set by the theme.
 
-- "Themes" — "Standard", "Kitty (dark)", "Kitty (light)", "No cat"
-   and "Remove theme" (see section 16).
+- "Themes" — "Standard", "Kitty (dark)", "Kitty (light)",
+   "New Year Kitty (dark)", "New Year Kitty (light)", "No cat" and
+   "Remove theme" (see section 16).
 
 - "Screenshot" — "Take screenshot" and "Screenshot hotkey": PrtScr or
    a custom key (see section 9).
@@ -552,11 +558,20 @@ How to choose a theme: menu → "Themes":
    bars).
 - "Kitty (dark)" — dark windows with a ginger frame, grey cats.
 - "Kitty (light)" — light windows with a pink frame, ginger cats.
+- "New Year Kitty (dark)" — blue windows with a golden frame, grey
+   cats.
+- "New Year Kitty (light)" — light windows with red title bars, ginger
+   cats.
 
-Themes that are not downloaded yet are marked "download". A theme is
-downloaded once (about 5–6 MB), an internet connection is needed.
-While it downloads, a window with percentages is shown. Themes are
-stored in the themes folder next to the program.
+Themes that are not downloaded yet are marked "download". Downloading
+needs an internet connection; one theme is 14 to 21 MB. While it
+downloads, a window with percentages is shown. Themes are stored in the
+themes folder next to the program.
+
+When new cats are added to a theme you have downloaded, the program
+loads them by itself after it has been updated. You do not need to click
+anything. If there is no internet connection, the old theme stays, and
+the program tries again the next time it starts.
 
 What changes in a cat theme:
 - the tray menu — in the theme colors, paw prints run from "Exit" to
@@ -571,9 +586,18 @@ What changes in a cat theme:
 - the colors of the translation window are set by the theme, so
    "Translation window color" is unavailable.
 
+What the New Year themes add:
+- snow on the top edge of the windows and a red hat between the ears;
+- a string of lights and snowflakes at the bottom of the translation
+   window;
+- New Year cats on the frame and New Year pictures in the corner.
+You can turn on the New Year themes at any time of the year. They do not
+turn on or off by themselves.
+
 "No cat" — no cat sits on the window frames. The ears, paw prints,
-corner picture and scratches stay. The item works only in a cat theme.
-Hover the mouse over it to see a hint.
+corner picture and scratches stay, and in a New Year theme so do the
+hat, the snow and the lights. The item works only in a cat theme. Hover
+the mouse over it to see a hint.
 
 "Remove theme" — remove a downloaded theme and free disk space. If you
 remove the theme that is currently selected, the program returns to
@@ -581,12 +605,12 @@ remove the theme that is currently selected, the program returns to
 
 The Catish language:
 
-The menu "Translation language" → "To language" has "Catish" (flag:\
-grey, white and ginger stripes with a paw). It works with any look:
-- in "Kitty (dark)" — grey kitties, in "Kitty (light)" — ginger ones;
+The menu "Translation language" → "To language" has "Catish" (a white
+flag with a dark paw). It works with any look:
+- in the dark cat themes — grey kitties, in the light ones — ginger;
 - in "Standard" — ginger kitties. If no cat theme is downloaded yet,
    "Catish" is marked "download": the program downloads a small set of
-   kitties (about 1 MB, an internet connection is needed).
+   kitties (about 3 MB, an internet connection is needed).
 Translation into Catish:
 - every word is replaced with a kitty; the same word always becomes
    the same kitty;
@@ -739,11 +763,16 @@ Online translation does not work (a crossed-out letter or a
 crossed-out cloud in the title bar of the translation window):\
 see section 13.
 
+The game shrinks to a window on the desktop when you translate:\
+the game resolution is lower than your monitor's. In the game
+settings, choose the same resolution as your monitor or borderless
+window mode.
+
 A black screen instead of the game:\
-the game runs in exclusive full-screen mode, which the program cannot
-see. Switch the game to windowed or borderless mode in its graphics
-settings. If the game has no such mode, maximize the game window or
-use a tool like Borderless Gaming.
+this happens with old games: the game runs in exclusive full-screen
+mode, which the program cannot see. Switch the game to windowed or
+borderless mode in its graphics settings. If the game has no such
+mode, maximize the game window or use a tool like Borderless Gaming.
 
 A language or an update does not download:\
 check the internet connection and try again. Then run
@@ -807,15 +836,13 @@ Toolmach Lingua is free. If it is useful to you, you can support the author:
 
 VirusTotal report for the archive:
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/5621985cd3f3307aa3124e148963c5015faeadc31f4dcb566b74372156974b95)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/58e101bcad1bc5ed6371447cacf21f32bb7443b7c66c2504fd00f8c700d8af8e)
 
-In this version only one antivirus, Bkav Pro, reports the archive. We believe this is a false positive and have written to Bkav.
-
-File: `Toolmach_0.23.2_portable.zip`  
-SHA-256: `5621985cd3f3307aa3124e148963c5015faeadc31f4dcb566b74372156974b95`
+File: `Toolmach_0.23.3_portable.zip`  
+SHA-256: `58e101bcad1bc5ed6371447cacf21f32bb7443b7c66c2504fd00f8c700d8af8e`
 
 Check the hash in PowerShell:
 
 ```powershell
-Get-FileHash .\Toolmach_0.23.2_portable.zip -Algorithm SHA256
+Get-FileHash .\Toolmach_0.23.3_portable.zip -Algorithm SHA256
 ```
