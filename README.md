@@ -6,13 +6,13 @@
 
 User guide
 
-Program version: 0.23.3  
+Program version: 0.23.4  
 Website: https://toolmach.click  
 Author's email: toolmachlingua@gmail.com
 
 ## Download
 
-Download the portable archive `Toolmach_0.23.3_portable.zip` from the [Releases](../../releases/latest) page.
+Download the portable archive `Toolmach_0.23.4_portable.zip` from the [Releases](../../releases/latest) page.
 
 ## Contents
 
@@ -836,13 +836,15 @@ Toolmach Lingua is free. If it is useful to you, you can support the author:
 
 VirusTotal report for the archive:
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/58e101bcad1bc5ed6371447cacf21f32bb7443b7c66c2504fd00f8c700d8af8e)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/4b3fb142fe8dd79303f7344528d988f256d76b95daad2c8ff3dbbec8223416bd)
 
-File: `Toolmach_0.23.3_portable.zip`  
-SHA-256: `58e101bcad1bc5ed6371447cacf21f32bb7443b7c66c2504fd00f8c700d8af8e`
+In this version only one antivirus, Bkav Pro, reports the archive. We believe this is a false positive and have written to Bkav.
+
+File: `Toolmach_0.23.4_portable.zip`  
+SHA-256: `4b3fb142fe8dd79303f7344528d988f256d76b95daad2c8ff3dbbec8223416bd`
 
 Check the hash in PowerShell:
 
 ```powershell
-Get-FileHash .\Toolmach_0.23.3_portable.zip -Algorithm SHA256
+Get-FileHash .\Toolmach_0.23.4_portable.zip -Algorithm SHA256
 ```

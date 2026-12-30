@@ -6,13 +6,13 @@
 
 Руководство пользователя
 
-Версия программы: 0.23.3  
+Версия программы: 0.23.4  
 Сайт: https://toolmach.click  
 Почта автора: toolmachlingua@gmail.com
 
 ## Скачать
 
-Скачайте портативный архив `Toolmach_0.23.3_portable.zip` на странице [Releases](../../releases/latest).
+Скачайте портативный архив `Toolmach_0.23.4_portable.zip` на странице [Releases](../../releases/latest).
 
 ## Содержание
 
@@ -811,13 +811,15 @@ Windows её не узнаёт. Если антивирус удалил фай�
 
 Отчёт VirusTotal для архива:
 
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/58e101bcad1bc5ed6371447cacf21f32bb7443b7c66c2504fd00f8c700d8af8e)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-report-394EFF?logo=virustotal&logoColor=white)](https://www.virustotal.com/gui/file/4b3fb142fe8dd79303f7344528d988f256d76b95daad2c8ff3dbbec8223416bd)
 
-Файл: `Toolmach_0.23.3_portable.zip`  
-SHA-256: `58e101bcad1bc5ed6371447cacf21f32bb7443b7c66c2504fd00f8c700d8af8e`
+В этой версии на архив срабатывает только один антивирус — Bkav Pro. Мы считаем это ложным срабатыванием и написали в Bkav.
+
+Файл: `Toolmach_0.23.4_portable.zip`  
+SHA-256: `4b3fb142fe8dd79303f7344528d988f256d76b95daad2c8ff3dbbec8223416bd`
 
 Проверить хеш в PowerShell:
 
 ```powershell
-Get-FileHash .\Toolmach_0.23.3_portable.zip -Algorithm SHA256
+Get-FileHash .\Toolmach_0.23.4_portable.zip -Algorithm SHA256
 ```
